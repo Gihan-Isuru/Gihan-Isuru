@@ -4,11 +4,12 @@
 
 ### 💻 Full Stack Developer at [Pixelbey](https://pixelbey.com/)
 
-**Building secure, scalable web applications and digital products for businesses worldwide.**
+**Building secure, scalable web applications and digital products for businesses in Sri Lanka and beyond.**
 
 [![Pixelbey](https://img.shields.io/badge/Company-Pixelbey-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixelbey.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Gihan--Isuru-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gihan-Isuru)
 [![Shinebey](https://img.shields.io/badge/Project-Shinebey-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shinebey.com/)
+[![Attendly QR](https://img.shields.io/badge/Project-Attendly_QR-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shinebey.com/attendlyqr/)
 
 </div>
 
@@ -28,7 +29,7 @@ const gihan = {
   backend: ["NestJS", "Node.js", "Prisma"],
   database: ["PostgreSQL", "MySQL"],
   interests: ["SaaS", "System Architecture", "API Development", "UI/UX"],
-  projects: ["Shinebey", "Attendly"],
+  projects: ["Shinebey", "Attendly QR"],
   philosophy: "Build with purpose. Keep learning. Ship quality software."
 };
 ```
@@ -36,7 +37,7 @@ const gihan = {
 - 🏢 **Working at:** [Pixelbey](https://pixelbey.com/)
 - 🚀 **Working on:** full-stack platforms, APIs, business software and digital experiences
 - 🧠 **Focused on:** clean code, performance, security and scalable architecture
-- 🌍 **Based in:** Sri Lanka; building for businesses worldwide
+- 🌍 **Based in:** Sri Lanka; open to projects worldwide
 - 🤝 **Interested in:** meaningful collaborations and challenging engineering problems
 
 ## 📊 GitHub Activity
@@ -86,7 +87,7 @@ const gihan = {
 
 ### [Pixelbey](https://pixelbey.com/)
 
-**Pixelbey** is the software development company where I work as a **Full Stack Developer**. Its work spans custom web applications, business systems, e-commerce solutions, APIs, and other digital products.
+**Pixelbey** is the software development company where I work as a **Full Stack Developer**. Its work spans custom web applications, business systems, e-commerce solutions, APIs, and its own products, including Shinebey, LumeEdu and Attendly QR.
 
 [![Visit Pixelbey](https://img.shields.io/badge/Explore-Pixelbey.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixelbey.com/)
 
@@ -95,7 +96,7 @@ const gihan = {
 | Project | What it does | Link |
 |---|---|---|
 | **Shinebey** | Digital wedding invitations and online RSVP experiences. | [Visit Shinebey](https://shinebey.com/) |
-| **Attendly** | Event registration, QR-based check-in, and attendee management platform. | *Project showcase coming soon* |
+| **Attendly QR** | Event registration, QR-based check-in, and attendee management platform. | [Visit Attendly QR](https://shinebey.com/attendlyqr/) |
 
 > Some projects are commercial or still in development, so their source code may not be publicly available.
 
